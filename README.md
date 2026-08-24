@@ -25,7 +25,7 @@ A stylish, modern, and responsive **Sign In & Sign Up Form** built using **HTML5
 ## 🚀 Live Demo & Video Tutorial
 
 📺 **Watch the full step-by-step tutorial on YouTube:**  
-[👉 Click Here to Watch on YouTube](https://www.youtube.com/@BuildVerseHub-x1u) *(Replace with your channel link)*
+[👉 Click Here to Watch on YouTube](https://www.youtube.com/@BuildVerseHub-x1u) 
 
 ---
 
